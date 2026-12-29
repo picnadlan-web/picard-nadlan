@@ -3,16 +3,62 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>פיקרד ניהול נכסים | Picard Property Management | Picard Gestion Immobilière</title>
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-2V5471Q38C"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-2V5471Q38C');
+<title>פיקרד ניהול נכסים | ניהול דירות בירושלים ובמודיעין</title>
+<meta name="description" content="ניהול נכסים אישי ומקצועי בירושלים ובמודיעין: איתור שוכרים, מעקב תשלומים, תיקונים ועדכונים שוטפים לבעלי דירות. יותר מ-15 שנות ניסיון.">
+<link rel="canonical" href="https://picardnadlan.co.il/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="פיקרד ניהול נכסים">
+<meta property="og:title" content="פיקרד ניהול נכסים | ניהול דירות בירושלים ובמודיעין">
+<meta property="og:description" content="ניהול נכסים אישי ומקצועי בירושלים ובמודיעין: איתור שוכרים, מעקב תשלומים, תיקונים ועדכונים שוטפים לבעלי דירות. יותר מ-15 שנות ניסיון.">
+<meta property="og:url" content="https://picardnadlan.co.il/">
+<meta property="og:image" content="https://picardnadlan.co.il/share-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="פיקרד ניהול נכסים, ירושלים ומודיעין">
+<meta property="og:locale" content="he_IL">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1A2744">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A2744'/%3E%3Cpath d='M32 13 11 31h6v20h30V31h6z' fill='%23C8A96E'/%3E%3Cpath d='M27 51V38h10v13z' fill='%231A2744'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "LocalBusiness",
+ "name": "פיקרד ניהול נכסים",
+ "alternateName": [
+  "Picard Property Management",
+  "Picard Gestion Immobilière"
+ ],
+ "url": "https://picardnadlan.co.il/",
+ "logo": "https://picardnadlan.co.il/logo.png",
+ "image": "https://picardnadlan.co.il/logo.png",
+ "telephone": "+972544634234",
+ "email": "picnadlan@gmail.com",
+ "founder": {
+  "@type": "Person",
+  "name": "יעקב פיקרד"
+ },
+ "areaServed": [
+  {
+   "@type": "City",
+   "name": "Jerusalem"
+  },
+  {
+   "@type": "City",
+   "name": "Modi'in"
+  }
+ ],
+ "knowsLanguage": [
+  "he",
+  "en",
+  "fr"
+ ]
+}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Heebo:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -25,7 +71,8 @@
     --cream-dark: #EEE8DC;
     --text-dark: #1A1A2E;
     --text-mid: #4A4A6A;
-    --text-light: #8A8AAA;
+    --text-light: #5C5C78;
+    --gold-text: #755826;
     --white: #FFFFFF;
   }
 
@@ -56,7 +103,7 @@
     border: 1px solid rgba(200,169,110,0.4);
     color: var(--gold-light);
     font-family: 'Heebo', sans-serif;
-    font-size: 13px;
+    font-size: 0.8125rem;
     letter-spacing: 0.08em;
     padding: 5px 16px;
     cursor: pointer;
@@ -104,7 +151,7 @@
     margin: 0 auto 30px;
   }
   .hero-tag {
-    font-size: 12px;
+    font-size: 0.75rem;
     letter-spacing: 0.3em;
     color: var(--gold);
     text-transform: uppercase;
@@ -113,7 +160,7 @@
   }
   .hero h1 {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(38px, 6vw, 72px);
+    font-size: clamp(2.375rem, 6vw, 4.5rem);
     font-weight: 700;
     color: var(--white);
     line-height: 1.15;
@@ -122,7 +169,7 @@
   }
   .hero h1 span { color: var(--gold); }
   .hero-sub {
-    font-size: clamp(16px, 2vw, 20px);
+    font-size: clamp(1rem, 2vw, 1.25rem);
     color: var(--gold-light);
     font-weight: 300;
     letter-spacing: 0.05em;
@@ -139,12 +186,13 @@
   }
   .hero-divider::before {
     content: '◆';
+    content: '◆' / '';
     position: absolute;
     left: 50%;
     top: 50%;
     transform: translate(-50%,-50%);
     color: var(--gold);
-    font-size: 10px;
+    font-size: 0.625rem;
     background: var(--navy);
     padding: 0 8px;
   }
@@ -161,7 +209,7 @@
     text-decoration: none;
     font-family: 'Heebo', sans-serif;
     font-weight: 600;
-    font-size: 15px;
+    font-size: 0.9375rem;
     padding: 16px 36px;
     border-radius: 3px;
     letter-spacing: 0.05em;
@@ -169,7 +217,6 @@
     display: flex;
     align-items: center;
     gap: 10px;
-    white-space: nowrap;
   }
   .btn-primary:hover {
     background: var(--gold-light);
@@ -182,7 +229,7 @@
     text-decoration: none;
     font-family: 'Heebo', sans-serif;
     font-weight: 500;
-    font-size: 15px;
+    font-size: 0.9375rem;
     padding: 16px 36px;
     border-radius: 3px;
     letter-spacing: 0.05em;
@@ -190,7 +237,6 @@
     display: flex;
     align-items: center;
     gap: 10px;
-    white-space: nowrap;
   }
   .btn-outline:hover {
     background: rgba(200,169,110,0.1);
@@ -200,23 +246,23 @@
   /* ─── SECTION SHARED ─── */
   section { padding: 90px 40px; }
   .section-tag {
-    font-size: 11px;
+    font-size: 0.8125rem;
     letter-spacing: 0.3em;
-    color: var(--gold);
+    color: var(--gold-text);
     text-transform: uppercase;
     margin-bottom: 12px;
     display: block;
   }
   .section-title {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(28px, 4vw, 44px);
+    font-size: clamp(1.75rem, 4vw, 2.75rem);
     font-weight: 600;
     color: var(--navy);
     line-height: 1.25;
     margin-bottom: 20px;
   }
   .section-lead {
-    font-size: 17px;
+    font-size: 1.0625rem;
     color: var(--text-mid);
     line-height: 1.8;
     max-width: 680px;
@@ -252,15 +298,15 @@
   html[dir="ltr"] .stat-box { border-right: none; border-left: 3px solid var(--gold); padding-right: 0; padding-left: 20px; }
   .stat-num {
     font-family: 'Playfair Display', serif;
-    font-size: 42px;
+    font-size: 2.625rem;
     font-weight: 700;
     color: var(--navy);
     line-height: 1;
     margin-bottom: 6px;
   }
-  .stat-num span { color: var(--gold); }
+  .stat-num span { color: var(--gold-text); }
   .stat-label {
-    font-size: 14px;
+    font-size: 0.875rem;
     color: var(--text-mid);
     line-height: 1.5;
   }
@@ -281,14 +327,14 @@
     transform: translate(40%, 40%);
   }
   .about-visual-icon {
-    font-size: 64px;
+    font-size: 4rem;
     margin-bottom: 24px;
     display: block;
     filter: sepia(1) saturate(2) hue-rotate(10deg);
   }
   .about-visual-text {
     font-family: 'Cormorant Garamond', serif;
-    font-size: 24px;
+    font-size: 1.5rem;
     font-style: italic;
     color: var(--gold-light);
     line-height: 1.6;
@@ -297,7 +343,7 @@
   }
   .about-visual-sig {
     margin-top: 24px;
-    font-size: 13px;
+    font-size: 0.8125rem;
     color: var(--gold);
     letter-spacing: 0.15em;
     text-transform: uppercase;
@@ -345,17 +391,17 @@
     align-items: center;
     justify-content: center;
     margin-bottom: 24px;
-    font-size: 24px;
+    font-size: 1.5rem;
   }
   .service-title {
     font-family: 'Playfair Display', serif;
-    font-size: 20px;
+    font-size: 1.25rem;
     font-weight: 600;
     color: var(--navy);
     margin-bottom: 14px;
   }
   .service-desc {
-    font-size: 15px;
+    font-size: 0.9375rem;
     color: var(--text-mid);
     line-height: 1.8;
   }
@@ -376,20 +422,20 @@
   .why-item { text-align: center; padding: 20px; }
   .why-num {
     font-family: 'Playfair Display', serif;
-    font-size: 52px;
+    font-size: 3.25rem;
     color: var(--gold);
-    opacity: 0.4;
+    opacity: 0.8;
     line-height: 1;
     margin-bottom: 16px;
   }
   .why-title {
-    font-size: 17px;
+    font-size: 1.0625rem;
     font-weight: 600;
     color: var(--white);
     margin-bottom: 10px;
   }
   .why-desc {
-    font-size: 14px;
+    font-size: 0.875rem;
     color: var(--gold-light);
     line-height: 1.7;
     opacity: 0.8;
@@ -421,26 +467,26 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 22px;
+    font-size: 1.375rem;
     flex-shrink: 0;
   }
   .contact-label {
-    font-size: 11px;
+    font-size: 0.8125rem;
     letter-spacing: 0.2em;
     text-transform: uppercase;
-    color: var(--gold);
+    color: var(--gold-text);
     margin-bottom: 6px;
   }
   .contact-value {
     font-family: 'Playfair Display', serif;
-    font-size: 20px;
+    font-size: 1.25rem;
     color: var(--navy);
     text-decoration: none;
     transition: color 0.2s;
   }
   .contact-value:hover { color: var(--gold-dark); }
   .contact-note {
-    font-size: 13px;
+    font-size: 0.8125rem;
     color: var(--text-light);
     margin-top: 4px;
   }
@@ -450,10 +496,10 @@
     padding: 50px 44px;
     text-align: center;
   }
-  .contact-cta-box .section-title { color: var(--white); font-size: 28px; }
+  .contact-cta-box .section-title { color: var(--white); font-size: 1.75rem; }
   .contact-cta-box p {
     color: var(--gold-light);
-    font-size: 15px;
+    font-size: 0.9375rem;
     line-height: 1.8;
     margin-bottom: 36px;
     opacity: 0.85;
@@ -463,13 +509,13 @@
   /* ─── FOOTER ─── */
   footer {
     background: var(--text-dark);
-    padding: 40px;
+    padding: 40px 40px 100px;
     text-align: center;
-    color: rgba(255,255,255,0.35);
-    font-size: 13px;
+    color: rgba(255,255,255,0.8);
+    font-size: 0.8125rem;
     letter-spacing: 0.05em;
   }
-  footer span { color: var(--gold); opacity: 0.7; }
+  footer span { color: var(--gold);  }
 
   /* ─── LANGUAGE SECTIONS ─── */
   .lang-section { display: none; }
@@ -480,17 +526,17 @@
     .lang-bar { padding: 10px 20px; }
     section { padding: 60px 24px; }
     .hero { padding: 60px 24px; }
-    .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+    .about-grid, .contact-grid { grid-template-columns: minmax(0, 1fr); gap: 40px; }
     .about-visual { display: none; }
     .about-stat-row { grid-template-columns: 1fr 1fr; }
-    footer { padding: 30px 24px; }
+    footer { padding: 30px 24px 100px; }
   }
 
   /* ─── TESTIMONIALS ─── */
   .testimonials { background: var(--white); }
   .testimonials-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr));
     gap: 28px;
     margin-top: 60px;
     max-width: 1100px;
@@ -501,15 +547,16 @@
     background: var(--cream);
     border: 1px solid rgba(200,169,110,0.2);
     border-radius: 4px;
-    padding: 36px 32px;
+    padding: 68px 32px 36px;
     position: relative;
   }
   .testimonial-card::before {
     content: '❝';
+    content: '❝' / '';
     position: absolute;
     top: 20px;
     right: 24px;
-    font-size: 48px;
+    font-size: 3rem;
     color: var(--gold);
     opacity: 0.25;
     font-family: 'Playfair Display', serif;
@@ -517,7 +564,7 @@
   }
   html[dir="ltr"] .testimonial-card::before { right: auto; left: 24px; }
   .testimonial-text {
-    font-size: 15px;
+    font-size: 0.9375rem;
     color: var(--text-mid);
     line-height: 1.85;
     margin-bottom: 24px;
@@ -539,44 +586,144 @@
     justify-content: center;
     color: var(--gold);
     font-family: 'Playfair Display', serif;
-    font-size: 16px;
+    font-size: 1rem;
     font-weight: 600;
     flex-shrink: 0;
   }
   .testimonial-name {
     font-weight: 600;
-    font-size: 15px;
+    font-size: 0.9375rem;
     color: var(--navy);
   }
   .testimonial-location {
-    font-size: 13px;
+    font-size: 0.8125rem;
     color: var(--text-light);
     margin-top: 2px;
   }
 
   /* ─── SCROLL ANIMATION ─── */
-  .fade-up {
+  .js .fade-up {
     opacity: 0;
     transform: translateY(30px);
     transition: opacity 0.7s ease, transform 0.7s ease;
   }
-  .fade-up.visible {
+  .js .fade-up.visible {
     opacity: 1;
     transform: none;
   }
+
+  /* ─── ACCESSIBILITY, WHATSAPP, COOKIES, VIDEO, LEGAL ─── */
+  [hidden] { display: none !important; }
+  :focus-visible { outline: 3px solid var(--navy) !important; outline-offset: 2px; box-shadow: 0 0 0 2px #fff, 0 0 0 7px #fff !important; }
+  main:focus { outline: none !important; box-shadow: none !important; }
+  .skip-link { position: fixed; top: -100px; inset-inline-start: 12px; z-index: 300; background: var(--white); color: var(--navy); padding: 12px 20px; border-radius: 3px; font-weight: 600; }
+  .skip-link:focus { top: 8px; }
+  .a11y-btn { width: 44px; height: 44px; flex-shrink: 0; display: none; align-items: center; justify-content: center; background: none; border: 1px solid rgba(200,169,110,0.6); border-radius: 50%; color: var(--gold-light); cursor: pointer; margin-inline-end: auto; }
+  .js .a11y-btn { display: flex; }
+  #a11y-panel { position: absolute; top: 100%; inset-inline-start: 12px; width: min(290px, calc(100vw - 24px)); background: var(--white); color: var(--navy); border: 2px solid var(--gold); border-radius: 4px; padding: 18px; box-shadow: 0 12px 40px rgba(26,39,68,0.3); }
+  .a11y-row { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
+  .a11y-row > span:first-child { flex: 1; font-size: 0.9375rem; }
+  #a11y-panel button, .cookie-banner button { min-width: 44px; min-height: 44px; padding: 8px 16px; font: 600 0.9375rem 'Heebo', sans-serif; background: var(--white); color: var(--navy); border: 2px solid var(--navy); border-radius: 3px; cursor: pointer; }
+  #a11y-panel button[aria-pressed="true"] { background: var(--navy); color: var(--white); }
+  #a11y-panel a { color: var(--navy); font-size: 0.9375rem; }
+  .wa-float { position: fixed; bottom: 20px; inset-inline-end: 20px; z-index: 90; width: 60px; height: 60px; border-radius: 50%; background: var(--gold); color: var(--navy); border: 2px solid var(--navy); display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 24px rgba(26,39,68,0.35); }
+  .wa-float:hover { background: var(--gold-light); }
+  .banner-open .wa-float { display: none; }
+  .cookie-banner { position: fixed; bottom: 0; left: 0; right: 0; z-index: 200; background: var(--white); color: var(--navy); border-top: 3px solid var(--gold); padding: 18px 24px; box-shadow: 0 -8px 30px rgba(26,39,68,0.2); max-height: 60vh; overflow: auto; }
+  .cookie-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; gap: 16px 24px; flex-wrap: wrap; }
+  .cookie-inner p { flex: 1 1 320px; font-size: 0.9375rem; line-height: 1.6; }
+  .cookie-inner a { color: var(--navy); }
+  .cookie-actions { display: flex; gap: 12px; }
+  .video-section { background: var(--cream); padding-bottom: 0; }
+  .video-box { max-width: 860px; aspect-ratio: 16 / 9; margin: 30px auto 0; background: var(--navy); border-radius: 4px; overflow: hidden; }
+  .video-box iframe { width: 100%; height: 100%; border: 0; display: block; }
+  .video-play { width: 100%; height: 100%; border: 0; background: var(--navy); color: var(--gold-light); font: 600 1.125rem 'Heebo', sans-serif; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; }
+  .video-play span { width: 76px; height: 76px; border-radius: 50%; background: var(--gold); color: var(--navy); font-size: 1.75rem; display: flex; align-items: center; justify-content: center; }
+  footer p + p, footer ul { margin-top: 14px; }
+  footer ul { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 22px; }
+  footer a, footer button { color: var(--gold-light); font: inherit; letter-spacing: inherit; background: none; border: 0; text-decoration: underline; cursor: pointer; display: inline-block; padding: 10px 4px; }
+  .legal { background: var(--white); padding: 60px 24px 80px; }
+  .legal article { max-width: 780px; margin: 0 auto; }
+  .legal h1 { font-family: 'Playfair Display', serif; font-size: clamp(1.875rem, 5vw, 2.75rem); color: var(--navy); line-height: 1.25; }
+  .legal h2 { font-size: 1.25rem; color: var(--navy); margin: 34px 0 10px; }
+  .legal p, .legal li { font-size: 1.0625rem; line-height: 1.8; color: var(--text-dark); overflow-wrap: anywhere; }
+  .legal p + p { margin-top: 10px; }
+  .legal ul { padding-inline-start: 24px; }
+  .legal a { color: var(--gold-text); }
+  .legal mark { background: #FFE08A; color: #000; }
+  html.hc { --cream: #FFFFFF; --cream-dark: #FFFFFF; --text-dark: #000000; --text-mid: #000000; --text-light: #000000; --navy: #050B1A; --gold: #FFD97A; --gold-light: #FFFFFF; --gold-text: #4A3300; --gold-dark: #4A3300; }
+  html.hc .why-desc, html.hc .contact-cta-box p, html.hc .why-num { opacity: 1; }
+  html.hc .service-card, html.hc .testimonial-card { border: 2px solid #000; }
+  html.hc footer { color: #fff; background: #000; }
+  @media (max-width: 768px) {
+    .lang-bar { padding: 8px 12px; gap: 8px; }
+    .contact-cta-box { padding: 40px 24px; }
+    .btn-primary, .btn-outline { padding: 16px 24px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+    .js .fade-up { opacity: 1; transform: none; }
+  }
+  .contact-item > div:last-child { min-width: 0; }
+  .contact-value { overflow-wrap: anywhere; }
+  .lang-section { overflow-wrap: anywhere; }
+  .lang-bar { flex-wrap: wrap; }
+  .hero h1 { font-size: min(clamp(2.375rem, 6vw, 4.5rem), 15vw); }
+
+  /* ─── IMAGES, ICONS, DIGITAL ─── */
+  .hero { background: linear-gradient(rgba(20,31,56,0.85), rgba(20,31,56,0.88)), url(hero.webp) center / cover no-repeat, var(--navy); }
+  .hero-divider::before { background: none; }
+  html.hc .hero { background: var(--navy); }
+  .about-visual { padding: 0; }
+  .about-visual img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+  .about-visual-body { padding: 30px 36px 34px; }
+  .photo-note { font-size: 0.8125rem; color: var(--gold-light); margin-top: 16px; }
+  .service-icon svg, .contact-icon-wrap svg { width: 28px; height: 28px; fill: none; stroke: var(--gold-text); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  .contact-icon-wrap svg { width: 24px; height: 24px; stroke: var(--gold); }
+  .digital { background: var(--white); }
+  .digital-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 70px; align-items: center; }
+  .digital-list { list-style: none; margin-top: 30px; display: grid; gap: 20px; }
+  .digital-list li { border-inline-start: 3px solid var(--gold); padding-inline-start: 18px; font-size: 1rem; line-height: 1.7; color: var(--text-mid); }
+  .digital-list strong { display: block; color: var(--navy); font-size: 1.0625rem; }
+  .demo { margin: 0; }
+  .demo figcaption { font-size: 0.875rem; color: var(--text-mid); text-align: center; margin-top: 14px; }
+  .phone { max-width: 310px; margin: 0 auto; background: var(--cream); border: 9px solid var(--navy); border-radius: 34px; padding: 20px 16px; box-shadow: 0 24px 60px rgba(26,39,68,0.25); color: var(--navy); }
+  .phone-title { font-weight: 600; font-size: 1.0625rem; }
+  .phone-sub { font-size: 0.8125rem; color: var(--text-mid); margin-bottom: 14px; }
+  .phone-row { background: #fff; border: 1px solid rgba(200,169,110,0.45); border-radius: 8px; padding: 12px; margin-top: 10px; font-size: 0.875rem; }
+  .phone-row b { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; font-weight: 600; margin-bottom: 3px; }
+  .phone-row i { font-style: normal; font-size: 0.75rem; background: var(--navy); color: var(--gold-light); border-radius: 10px; padding: 2px 9px; }
+  .phone-sign { display: block; width: 130px; height: 34px; margin-top: 4px; fill: none; stroke: var(--navy); stroke-width: 2; stroke-linecap: round; }
+  @media (max-width: 768px) { .about-visual { display: block; } .digital-grid { grid-template-columns: minmax(0, 1fr); gap: 44px; } }
 </style>
 </head>
 <body>
 
+<a class="skip-link" href="#main-he" data-t="skip">דלג לתוכן</a>
+
 <!-- LANGUAGE BAR -->
-<nav class="lang-bar">
-  <button class="lang-btn active" onclick="setLang('he')">עברית</button>
-  <button class="lang-btn" onclick="setLang('en')">English</button>
-  <button class="lang-btn" onclick="setLang('fr')">Français</button>
+<nav class="lang-bar" aria-label="בחירת שפה" data-label="nav">
+  <button type="button" class="a11y-btn" aria-label="תפריט נגישות" data-label="a11y" aria-expanded="false" aria-controls="a11y-panel">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="4" r="1.6" fill="currentColor"/><path d="M4 8.5l8 1.5 8-1.5M12 10v5M12 15l-3.5 6.5M12 15l3.5 6.5"/></svg>
+  </button>
+  <button type="button" class="lang-btn active" data-lang="he" lang="he" aria-pressed="true">עברית</button>
+  <button type="button" class="lang-btn" data-lang="en" lang="en" aria-pressed="false">English</button>
+  <button type="button" class="lang-btn" data-lang="fr" lang="fr" aria-pressed="false">Français</button>
+  <div id="a11y-panel" role="group" aria-label="תפריט נגישות" data-label="a11y" hidden>
+    <div class="a11y-row"><span data-t="size">גודל טקסט</span>
+      <button type="button" id="a11y-minus" aria-label="הקטנת טקסט" data-label="smaller">−</button>
+      <span id="a11y-size" aria-live="polite" dir="ltr">100%</span>
+      <button type="button" id="a11y-plus" aria-label="הגדלת טקסט" data-label="bigger">+</button></div>
+    <div class="a11y-row"><button type="button" id="a11y-hc" aria-pressed="false" data-t="hc">ניגודיות גבוהה</button>
+      <button type="button" id="a11y-reset" data-t="reset">איפוס</button></div>
+    <a href="accessibility.html" data-href="accessibility.html" data-t="stmt">הצהרת נגישות</a>
+  </div>
 </nav>
 
 <!-- ══════════════════════════════════════════ HEBREW ══ -->
-<div id="lang-he" class="lang-section active" dir="rtl">
+<div id="lang-he" class="lang-section active" lang="he" dir="rtl">
+  <main id="main-he" tabindex="-1">
 
   <header class="hero">
     <p class="hero-tag">ניהול נכסים מקצועי ואישי</p>
@@ -585,11 +732,11 @@
     <div class="hero-divider"></div>
     <div class="cta-row">
       <a href="https://wa.me/972544634234" class="btn-primary">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.535 5.865L.057 23.854a.5.5 0 0 0 .608.608l6.059-1.463A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.68-.497-5.22-1.368l-.373-.214-3.869.934.977-3.788-.234-.392A9.953 9.953 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.535 5.865L.057 23.854a.5.5 0 0 0 .608.608l6.059-1.463A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.68-.497-5.22-1.368l-.373-.214-3.869.934.977-3.788-.234-.392A9.953 9.953 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
         וואטסאפ
       </a>
       <a href="mailto:picnadlan@gmail.com" class="btn-outline">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
         שלח מייל
       </a>
     </div>
@@ -614,10 +761,22 @@
         </div>
       </div>
       <div class="about-visual fade-up">
-        <span class="about-visual-icon">🏙️</span>
+        <img src="property.webp" width="1000" height="667" loading="lazy" decoding="async" alt="סלון מואר בדירה עם חלון רחב ונוף לשכונות ירושלים">
+        <div class="about-visual-body">
         <p class="about-visual-text">"הנכס שלך מנוהל כאילו היה שלנו — בזהירות, במקצועיות ובלב שלם."</p>
         <p class="about-visual-sig">— יעקב פיקרד</p>
+        <p class="photo-note">התמונות באתר להמחשה</p>
+        </div>
       </div>
+    </div>
+  </section>
+
+  <!-- VIDEO: hidden until an ID is set in VIDEOS (script below) -->
+  <section class="video-section" data-video="he" hidden>
+    <div class="max-container">
+      <span class="section-tag">סרטון</span>
+      <h2 class="section-title">הכירו את פיקרד ניהול נכסים</h2>
+      <div class="video-box"></div>
     </div>
   </section>
 
@@ -627,36 +786,63 @@
       <h2 class="section-title fade-up">מה אנחנו מציעים</h2>
       <div class="services-grid">
         <div class="service-card fade-up">
-          <div class="service-icon">🔍</div>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10" cy="8" r="4"/><path d="M3 20c0-4 3-6 7-6M17 14a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM19.2 19.2 21.5 21.5"/></svg></div>
           <h3 class="service-title">איתור שוכרים</h3>
           <p class="service-desc">איתור שוכרים בעלי רקע יציב ויכולת כלכלית מוכחת — בדיקה יסודית לפני כל חוזה.</p>
         </div>
         <div class="service-card fade-up">
-          <div class="service-icon">📞</div>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></div>
           <h3 class="service-title">מענה ושירות</h3>
           <p class="service-desc">זמינות מלאה עבורך ועבור השוכרים לטיפול בכל צורכי הנכס, בכל שאלה ובכל בעיה.</p>
         </div>
         <div class="service-card fade-up">
-          <div class="service-icon">🔧</div>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 1 5.3-3L17 6.3l.7 2 2 .7 2.8-2.8a4 4 0 0 1-5.4 5.2L8 20.5a2.1 2.1 0 0 1-3-3l9.200-9.100a4 4 0 0 1 .3-1.900z"/></svg></div>
           <h3 class="service-title">תיקונים ושיפוצים</h3>
           <p class="service-desc">ניהול ופיקוח מקצועי על ביצוע תיקונים ושיפוצים בנכס — על פי הצורך ובתקציב הנכון.</p>
         </div>
         <div class="service-card fade-up">
-          <div class="service-icon">💳</div>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.500" y="5" width="19" height="14" rx="2"/><path d="M2.500 10h19M6 15h4"/></svg></div>
           <h3 class="service-title">מעקב תשלומים</h3>
           <p class="service-desc">מעקב שוטף אחר חיובים ותשלומי שכר דירה, עם דיווח שקוף ומסודר לבעל הנכס.</p>
         </div>
         <div class="service-card fade-up">
-          <div class="service-icon">📋</div>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.500h6V4M8.500 10h7M8.500 14h7M8.500 17.500h4"/></svg></div>
           <h3 class="service-title">עדכונים שוטפים</h3>
           <p class="service-desc">עדכון תקופתי מסודר על הנעשה בנכס — כך שתהיה תמיד מעודכן ורגוע.</p>
         </div>
         <div class="service-card fade-up">
-          <div class="service-icon">🤝</div>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21c0-4.500 3.500-7 8-7s8 2.500 8 7M9.500 18l2 2 3.500-3.500"/></svg></div>
           <h3 class="service-title">ליווי אישי</h3>
           <p class="service-desc">שירות אישי ומקצועי לכל אורך הדרך — לא מוקד, לא מחלקות, אלא אדם אחד שאחראי.</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="digital">
+    <div class="digital-grid">
+      <div>
+        <span class="section-tag">ניהול דיגיטלי</span>
+        <h2 class="section-title fade-up">הכול מתועד, הכול שקוף</h2>
+        <div class="gold-line"></div>
+        <p class="section-lead fade-up">לצד השירות האישי, פיתחנו כלים דיגיטליים משלנו. כך מה שנעשה בנכס נרשם במקום אחד, ולא הולך לאיבוד בין הודעות.</p>
+        <ul class="digital-list">
+          <li><strong>תיעוד מלא</strong>ביקורים, תקלות, תשלומים ומסמכים, עם תמונות וסרטונים מהשטח.</li>
+          <li><strong>מעקב אחר תקלות</strong>לכל תקלה יש סטטוס ברור, מהדיווח ועד הסיום.</li>
+          <li><strong>דוח לבעל הנכס</strong>אני שולח לך קישור לדוח על הדירה שלך, עם תמונות ופירוט. הוא נפתח בטלפון, בלי סיסמה ובלי אפליקציה.</li>
+          <li><strong>חתימה על חוזים מרחוק</strong>משכיר, שוכר וערבים חותמים מהטלפון, גם מחו"ל.</li>
+        </ul>
+      </div>
+      <figure class="demo fade-up">
+        <div class="phone" aria-hidden="true">
+          <div class="phone-title">דוח נכס</div>
+          <div class="phone-sub">דירה לדוגמה, ירושלים</div>
+          <div class="phone-row"><b>ביקור בנכס<i>תועד</i></b>נבדקו מים, חשמל ומזגן</div>
+          <div class="phone-row"><b>נזילה במטבח<i>טופלה</i></b>הברז הוחלף, צורפו תמונות</div>
+          <div class="phone-row"><b>חוזה שכירות<i>נחתם</i></b><svg class="phone-sign" viewBox="0 0 130 34"><path d="M6 24c10-22 16-22 14-6s8 6 13-4 8-6 7 4 9 4 14-4 8 0 9 4 10 2 18-6 22-6 40-2"/></svg></div>
+        </div>
+        <figcaption>הדמיה עם נתונים לדוגמה</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -666,22 +852,22 @@
       <h2 class="section-title fade-up">פשוט נכון לנכס שלך</h2>
       <div class="why-grid">
         <div class="why-item fade-up">
-          <div class="why-num">01</div>
-          <h3 class="why-title">3 ערים, היכרות עמוקה</h3>
+          <div class="why-num" aria-hidden="true">01</div>
+          <h3 class="why-title">2 ערים, היכרות עמוקה</h3>
           <p class="why-desc">היכרות מעמיקה עם שוק השכירות בירושלים ומודיעין</p>
         </div>
         <div class="why-item fade-up">
-          <div class="why-num">02</div>
+          <div class="why-num" aria-hidden="true">02</div>
           <h3 class="why-title">חיסכון בזמן וכסף</h3>
           <p class="why-desc">ניהול מקצועי שמונע בעיות ומפחית עלויות בטווח הארוך</p>
         </div>
         <div class="why-item fade-up">
-          <div class="why-num">03</div>
+          <div class="why-num" aria-hidden="true">03</div>
           <h3 class="why-title">שקיפות מלאה</h3>
           <p class="why-desc">דיווח שוטף, שקוף ומדויק — אתה תמיד יודע מה קורה</p>
         </div>
         <div class="why-item fade-up">
-          <div class="why-num">04</div>
+          <div class="why-num" aria-hidden="true">04</div>
           <h3 class="why-title">לקוחות מרוצים</h3>
           <p class="why-desc">ניסיון של שנים ומוניטין מוכח של שירות אמין ואיכותי</p>
         </div>
@@ -696,15 +882,15 @@
         <h2 class="section-title fade-up">נשמח לשמוע ממך</h2>
         <div class="gold-line"></div>
         <div class="contact-item fade-up">
-          <div class="contact-icon-wrap">📱</div>
+          <div class="contact-icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.500"/><path d="M11 18.500h2"/></svg></div>
           <div>
             <p class="contact-label">טלפון ווואטסאפ</p>
-            <a href="https://wa.me/972544634234" class="contact-value">054-463-4234</a>
-            <p class="contact-note">זמין גם בווואטסאפ</p>
+            <a href="tel:+972544634234" class="contact-value" dir="ltr">054-463-4234</a>
+            <p class="contact-note">זמין גם בוואטסאפ</p>
           </div>
         </div>
         <div class="contact-item fade-up">
-          <div class="contact-icon-wrap">✉️</div>
+          <div class="contact-icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg></div>
           <div>
             <p class="contact-label">דואר אלקטרוני</p>
             <a href="mailto:picnadlan@gmail.com" class="contact-value">picnadlan@gmail.com</a>
@@ -712,7 +898,7 @@
           </div>
         </div>
         <div class="contact-item fade-up">
-          <div class="contact-icon-wrap">📍</div>
+          <div class="contact-icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s7-7 7-12.500A7 7 0 0 0 5 9.500C5 15 12 22 12 22z"/><circle cx="12" cy="9.500" r="2.500"/></svg></div>
           <div>
             <p class="contact-label">אזור פעילות</p>
             <p class="contact-value" style="cursor:default">ירושלים · מודיעין</p>
@@ -724,7 +910,7 @@
         <p>צור קשר עכשיו ונבנה יחד את הפתרון הנכון לנכס שלך. שיחה ראשונה — ללא עלות וללא התחייבות.</p>
         <div class="cta-col">
           <a href="https://wa.me/972544634234" class="btn-primary" style="justify-content:center;">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.535 5.865L.057 23.854a.5.5 0 0 0 .608.608l6.059-1.463A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.68-.497-5.22-1.368l-.373-.214-3.869.934.977-3.788-.234-.392A9.953 9.953 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.535 5.865L.057 23.854a.5.5 0 0 0 .608.608l6.059-1.463A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.68-.497-5.22-1.368l-.373-.214-3.869.934.977-3.788-.234-.392A9.953 9.953 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
             שלח וואטסאפ עכשיו
           </a>
           <a href="mailto:picnadlan@gmail.com" class="btn-outline" style="justify-content:center;color:var(--gold-light);border-color:rgba(200,169,110,0.4);">
@@ -743,7 +929,7 @@
         <div class="testimonial-card fade-up">
           <p class="testimonial-text">אני ממליץ על יעקב שמטפל בדירה שלנו במודיעין. במהלך השנים יעקב נתן מענה לכל בעיה שעלתה וטיפל בבעיות סבוכות מול שוכרים, מול ועד הבית ודיירי הבניין והוביל עבודות לתיקון בבניין. הוא עושה מעל ומעבר ברוח טובה ובהצלחה מרובה תוך שמירה על זכויותינו וצמצום הוצאות.</p>
           <div class="testimonial-author">
-            <div class="testimonial-avatar">י</div>
+            <div class="testimonial-avatar" aria-hidden="true">י</div>
             <div>
               <p class="testimonial-name">יואל ושרה</p>
               <p class="testimonial-location">מושב מבוא מודיעין</p>
@@ -753,7 +939,7 @@
         <div class="testimonial-card fade-up">
           <p class="testimonial-text">אנחנו שמחים לכתוב המלצה ליעקב פיקרד שנותן לנו שירות לדירה שבבעלותנו בשכונת גבעת שאול. יעקב נותן שירות אמין ומאוד יעיל, ועונה על כל פניה של השוכרים וכל צורך שקשור בטיפול בירוקרטי ו/או אחזקת הנכס תמיד ברוח טובה ומענה זריז. אנחנו ממליצים עליו בשמחה.</p>
           <div class="testimonial-author">
-            <div class="testimonial-avatar">מ</div>
+            <div class="testimonial-avatar" aria-hidden="true">מ</div>
             <div>
               <p class="testimonial-name">מיכאל ורותי</p>
               <p class="testimonial-location">גוש עציון</p>
@@ -763,7 +949,7 @@
         <div class="testimonial-card fade-up">
           <p class="testimonial-text">יעקב פיקרד מנהל את הדירה שלי בקטמונים בירושלים. למעט עדכונים שוטפים יש לי שקט ובטחון וידיעה ברורה שהכול מטופל על הצד הטוב ביותר.</p>
           <div class="testimonial-author">
-            <div class="testimonial-avatar">נ</div>
+            <div class="testimonial-avatar" aria-hidden="true">נ</div>
             <div>
               <p class="testimonial-name">נחום</p>
               <p class="testimonial-location">ירושלים</p>
@@ -773,7 +959,7 @@
         <div class="testimonial-card fade-up">
           <p class="testimonial-text">כבר כמה שנים שיעקב מנהל את הנכס שלנו בשכונת קטמון. הוא זמין תמיד ונותן מענה מהיר לנו כבעלי הנכס ולשוכרים לכל צורך שקשור לדירה. אנו ממליצים בחום.</p>
           <div class="testimonial-author">
-            <div class="testimonial-avatar">מ</div>
+            <div class="testimonial-avatar" aria-hidden="true">מ</div>
             <div>
               <p class="testimonial-name">מאיר ה'</p>
               <p class="testimonial-location">ירושלים</p>
@@ -784,13 +970,23 @@
     </div>
   </section>
 
+  </main>
+
   <footer>
-    <p>© 2025 פיקרד ניהול נכסים — <span>ירושלים · מודיעין</span> | 054-463-4234 | picnadlan@gmail.com</p>
+    <p>© 2026 פיקרד ניהול נכסים | יעקב פיקרד, עוסק פטור | <span>ירושלים · מודיעין</span></p>
+    <p><a href="tel:+972544634234" dir="ltr">054-463-4234</a> | <a href="mailto:picnadlan@gmail.com">picnadlan@gmail.com</a></p>
+    <ul>
+      <li><a href="accessibility.html?lang=he">הצהרת נגישות</a></li>
+      <li><a href="privacy.html?lang=he">מדיניות פרטיות</a></li>
+      <li><a href="terms.html?lang=he">תנאי שימוש</a></li>
+      <li><button type="button" class="cookie-settings">הגדרות עוגיות</button></li>
+    </ul>
   </footer>
 </div>
 
 <!-- ══════════════════════════════════════════ ENGLISH ══ -->
-<div id="lang-en" class="lang-section" dir="ltr">
+<div id="lang-en" class="lang-section" lang="en" dir="ltr">
+  <main id="main-en" tabindex="-1">
 
   <header class="hero">
     <p class="hero-tag">Professional & Personal Property Management</p>
@@ -799,11 +995,11 @@
     <div class="hero-divider"></div>
     <div class="cta-row">
       <a href="https://wa.me/972544634234" class="btn-primary">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.535 5.865L.057 23.854a.5.5 0 0 0 .608.608l6.059-1.463A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.68-.497-5.22-1.368l-.373-.214-3.869.934.977-3.788-.234-.392A9.953 9.953 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.535 5.865L.057 23.854a.5.5 0 0 0 .608.608l6.059-1.463A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.68-.497-5.22-1.368l-.373-.214-3.869.934.977-3.788-.234-.392A9.953 9.953 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
         WhatsApp
       </a>
       <a href="mailto:picnadlan@gmail.com" class="btn-outline">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
         Send Email
       </a>
     </div>
@@ -828,10 +1024,22 @@
         </div>
       </div>
       <div class="about-visual fade-up">
-        <span class="about-visual-icon">🏙️</span>
+        <img src="property.webp" width="1000" height="667" loading="lazy" decoding="async" alt="Bright apartment living room with a wide window overlooking Jerusalem">
+        <div class="about-visual-body">
         <p class="about-visual-text">"Your property managed as if it were our own — with care, professionalism, and full commitment."</p>
         <p class="about-visual-sig">— Yaakov Picard</p>
+        <p class="photo-note">Images on this site are illustrative</p>
+        </div>
       </div>
+    </div>
+  </section>
+
+  <!-- VIDEO: hidden until an ID is set in VIDEOS (script below) -->
+  <section class="video-section" data-video="en" hidden>
+    <div class="max-container">
+      <span class="section-tag">Video</span>
+      <h2 class="section-title">Meet Picard Property Management</h2>
+      <div class="video-box"></div>
     </div>
   </section>
 
@@ -841,36 +1049,63 @@
       <h2 class="section-title fade-up">What We Offer</h2>
       <div class="services-grid">
         <div class="service-card fade-up">
-          <div class="service-icon">🔍</div>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10" cy="8" r="4"/><path d="M3 20c0-4 3-6 7-6M17 14a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM19.2 19.2 21.5 21.5"/></svg></div>
           <h3 class="service-title">Tenant Screening</h3>
           <p class="service-desc">Finding tenants with a stable background and proven financial capacity — thorough vetting before every lease.</p>
         </div>
         <div class="service-card fade-up">
-          <div class="service-icon">📞</div>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></div>
           <h3 class="service-title">Availability & Support</h3>
           <p class="service-desc">Full availability for you and your tenants to handle all property needs, questions, and issues.</p>
         </div>
         <div class="service-card fade-up">
-          <div class="service-icon">🔧</div>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 1 5.3-3L17 6.3l.7 2 2 .7 2.8-2.8a4 4 0 0 1-5.4 5.2L8 20.5a2.1 2.1 0 0 1-3-3l9.200-9.100a4 4 0 0 1 .3-1.900z"/></svg></div>
           <h3 class="service-title">Repairs & Renovations</h3>
           <p class="service-desc">Professional management and supervision of repairs and renovations — on time and on budget.</p>
         </div>
         <div class="service-card fade-up">
-          <div class="service-icon">💳</div>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.500" y="5" width="19" height="14" rx="2"/><path d="M2.500 10h19M6 15h4"/></svg></div>
           <h3 class="service-title">Rent Tracking</h3>
           <p class="service-desc">Ongoing tracking of charges and rent payments, with transparent and organized reporting to the owner.</p>
         </div>
         <div class="service-card fade-up">
-          <div class="service-icon">📋</div>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.500h6V4M8.500 10h7M8.500 14h7M8.500 17.500h4"/></svg></div>
           <h3 class="service-title">Regular Updates</h3>
           <p class="service-desc">Periodic, organized updates on what's happening at your property — so you're always informed and at ease.</p>
         </div>
         <div class="service-card fade-up">
-          <div class="service-icon">🤝</div>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21c0-4.500 3.500-7 8-7s8 2.500 8 7M9.500 18l2 2 3.500-3.500"/></svg></div>
           <h3 class="service-title">Personal Accompaniment</h3>
           <p class="service-desc">Personal, professional service throughout — not a call center, not departments, just one accountable person.</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="digital">
+    <div class="digital-grid">
+      <div>
+        <span class="section-tag">Digital management</span>
+        <h2 class="section-title fade-up">Everything documented, everything clear</h2>
+        <div class="gold-line"></div>
+        <p class="section-lead fade-up">Alongside personal service, we built our own digital tools. What happens at your property is recorded in one place instead of getting lost between messages.</p>
+        <ul class="digital-list">
+          <li><strong>Full documentation</strong>Visits, faults, payments and documents, with photos and videos from the property.</li>
+          <li><strong>Fault tracking</strong>Every fault has a clear status, from report to completion.</li>
+          <li><strong>Owner report</strong>I send you a link to a report on your apartment, with photos and details. It opens on your phone, with no password or app.</li>
+          <li><strong>Remote contract signing</strong>Landlord, tenant and guarantors sign from their phones, even from abroad.</li>
+        </ul>
+      </div>
+      <figure class="demo fade-up">
+        <div class="phone" aria-hidden="true">
+          <div class="phone-title">Property report</div>
+          <div class="phone-sub">Sample apartment, Jerusalem</div>
+          <div class="phone-row"><b>Property visit<i>Logged</i></b>Water, power and A/C checked</div>
+          <div class="phone-row"><b>Kitchen leak<i>Resolved</i></b>Faucet replaced, photos attached</div>
+          <div class="phone-row"><b>Lease agreement<i>Signed</i></b><svg class="phone-sign" viewBox="0 0 130 34"><path d="M6 24c10-22 16-22 14-6s8 6 13-4 8-6 7 4 9 4 14-4 8 0 9 4 10 2 18-6 22-6 40-2"/></svg></div>
+        </div>
+        <figcaption>Illustration with sample data</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -880,22 +1115,22 @@
       <h2 class="section-title fade-up">Simply Right for Your Property</h2>
       <div class="why-grid">
         <div class="why-item fade-up">
-          <div class="why-num">01</div>
-          <h3 class="why-title">3-City Expertise</h3>
+          <div class="why-num" aria-hidden="true">01</div>
+          <h3 class="why-title">2-City Expertise</h3>
           <p class="why-desc">Deep knowledge of the rental markets in Jerusalem and Modi'in</p>
         </div>
         <div class="why-item fade-up">
-          <div class="why-num">02</div>
+          <div class="why-num" aria-hidden="true">02</div>
           <h3 class="why-title">Save Time & Money</h3>
           <p class="why-desc">Professional management that prevents problems and reduces costs long-term</p>
         </div>
         <div class="why-item fade-up">
-          <div class="why-num">03</div>
+          <div class="why-num" aria-hidden="true">03</div>
           <h3 class="why-title">Full Transparency</h3>
           <p class="why-desc">Ongoing, transparent, and accurate reporting — you always know what's happening</p>
         </div>
         <div class="why-item fade-up">
-          <div class="why-num">04</div>
+          <div class="why-num" aria-hidden="true">04</div>
           <h3 class="why-title">Satisfied Clients</h3>
           <p class="why-desc">Years of experience and a proven reputation for reliable, quality service</p>
         </div>
@@ -910,15 +1145,15 @@
         <h2 class="section-title fade-up">We'd Love to Hear From You</h2>
         <div class="gold-line"></div>
         <div class="contact-item fade-up">
-          <div class="contact-icon-wrap">📱</div>
+          <div class="contact-icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.500"/><path d="M11 18.500h2"/></svg></div>
           <div>
             <p class="contact-label">Phone & WhatsApp</p>
-            <a href="https://wa.me/972544634234" class="contact-value">+972 54-463-4234</a>
+            <a href="tel:+972544634234" class="contact-value" dir="ltr">+972 54-463-4234</a>
             <p class="contact-note">Available on WhatsApp</p>
           </div>
         </div>
         <div class="contact-item fade-up">
-          <div class="contact-icon-wrap">✉️</div>
+          <div class="contact-icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg></div>
           <div>
             <p class="contact-label">Email</p>
             <a href="mailto:picnadlan@gmail.com" class="contact-value">picnadlan@gmail.com</a>
@@ -926,7 +1161,7 @@
           </div>
         </div>
         <div class="contact-item fade-up">
-          <div class="contact-icon-wrap">📍</div>
+          <div class="contact-icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s7-7 7-12.500A7 7 0 0 0 5 9.500C5 15 12 22 12 22z"/><circle cx="12" cy="9.500" r="2.500"/></svg></div>
           <div>
             <p class="contact-label">Service Area</p>
             <p class="contact-value" style="cursor:default">Jerusalem · Modi'in</p>
@@ -938,7 +1173,7 @@
         <p>Get in touch now and let's build the right solution for your property together. First consultation — no cost, no obligation.</p>
         <div class="cta-col">
           <a href="https://wa.me/972544634234" class="btn-primary" style="justify-content:center;">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.535 5.865L.057 23.854a.5.5 0 0 0 .608.608l6.059-1.463A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.68-.497-5.22-1.368l-.373-.214-3.869.934.977-3.788-.234-.392A9.953 9.953 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.535 5.865L.057 23.854a.5.5 0 0 0 .608.608l6.059-1.463A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.68-.497-5.22-1.368l-.373-.214-3.869.934.977-3.788-.234-.392A9.953 9.953 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
             WhatsApp Us Now
           </a>
           <a href="mailto:picnadlan@gmail.com" class="btn-outline" style="justify-content:center;color:var(--gold-light);border-color:rgba(200,169,110,0.4);">
@@ -957,7 +1192,7 @@
         <div class="testimonial-card fade-up">
           <p class="testimonial-text">I recommend Yaakov who manages our apartment in Modi'in. Over the years, Yaakov addressed every issue that arose and handled complex situations with tenants, the building committee, and led repair work in the building. He goes above and beyond with a great attitude, while protecting our rights and minimizing expenses.</p>
           <div class="testimonial-author">
-            <div class="testimonial-avatar">Y</div>
+            <div class="testimonial-avatar" aria-hidden="true">Y</div>
             <div>
               <p class="testimonial-name">Yoel & Sarah</p>
               <p class="testimonial-location">Mevo Modi'in</p>
@@ -967,7 +1202,7 @@
         <div class="testimonial-card fade-up">
           <p class="testimonial-text">We are happy to recommend Yaakov Picard who manages our apartment in the Givat Shaul neighborhood. Yaakov provides reliable and very efficient service, responding to every tenant request and every maintenance need — always with a positive attitude and a quick response. We highly recommend him.</p>
           <div class="testimonial-author">
-            <div class="testimonial-avatar">M</div>
+            <div class="testimonial-avatar" aria-hidden="true">M</div>
             <div>
               <p class="testimonial-name">Michael & Ruth</p>
               <p class="testimonial-location">Gush Etzion</p>
@@ -975,9 +1210,9 @@
           </div>
         </div>
         <div class="testimonial-card fade-up">
-          <p class="testimonial-text">Yaakov Picard manages my apartment in the Katamon neighborhood in Jerusalem. Beyond regular updates, I have peace of mind and the clear knowledge that everything is handled in the best possible way.</p>
+          <p class="testimonial-text">Yaakov Picard manages my apartment in the Katamonim neighborhood in Jerusalem. Beyond regular updates, I have peace of mind and the clear knowledge that everything is handled in the best possible way.</p>
           <div class="testimonial-author">
-            <div class="testimonial-avatar">N</div>
+            <div class="testimonial-avatar" aria-hidden="true">N</div>
             <div>
               <p class="testimonial-name">Nachum</p>
               <p class="testimonial-location">Jerusalem</p>
@@ -987,7 +1222,7 @@
         <div class="testimonial-card fade-up">
           <p class="testimonial-text">For several years now, Yaakov has been managing our property in the Katamon neighborhood. He is always available and responds quickly to us as owners and to tenants for any need related to the apartment. We warmly recommend him.</p>
           <div class="testimonial-author">
-            <div class="testimonial-avatar">M</div>
+            <div class="testimonial-avatar" aria-hidden="true">M</div>
             <div>
               <p class="testimonial-name">Meir H.</p>
               <p class="testimonial-location">Jerusalem</p>
@@ -998,13 +1233,23 @@
     </div>
   </section>
 
+  </main>
+
   <footer>
-    <p>© 2025 Picard Property Management — <span>Jerusalem · Modi'in</span> | +972 54-463-4234 | picnadlan@gmail.com</p>
+    <p>© 2026 Picard Property Management | Yaakov Picard, exempt dealer (Osek Patur) | <span>Jerusalem · Modi'in</span></p>
+    <p><a href="tel:+972544634234" dir="ltr">+972 54-463-4234</a> | <a href="mailto:picnadlan@gmail.com">picnadlan@gmail.com</a></p>
+    <ul>
+      <li><a href="accessibility.html?lang=en">Accessibility statement</a></li>
+      <li><a href="privacy.html?lang=en">Privacy policy</a></li>
+      <li><a href="terms.html?lang=en">Terms of use</a></li>
+      <li><button type="button" class="cookie-settings">Cookie settings</button></li>
+    </ul>
   </footer>
 </div>
 
 <!-- ══════════════════════════════════════════ FRENCH ══ -->
-<div id="lang-fr" class="lang-section" dir="ltr">
+<div id="lang-fr" class="lang-section" lang="fr" dir="ltr">
+  <main id="main-fr" tabindex="-1">
 
   <header class="hero">
     <p class="hero-tag">Gestion immobilière professionnelle & personnelle</p>
@@ -1013,11 +1258,11 @@
     <div class="hero-divider"></div>
     <div class="cta-row">
       <a href="https://wa.me/972544634234" class="btn-primary">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.535 5.865L.057 23.854a.5.5 0 0 0 .608.608l6.059-1.463A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.68-.497-5.22-1.368l-.373-.214-3.869.934.977-3.788-.234-.392A9.953 9.953 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.535 5.865L.057 23.854a.5.5 0 0 0 .608.608l6.059-1.463A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.68-.497-5.22-1.368l-.373-.214-3.869.934.977-3.788-.234-.392A9.953 9.953 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
         WhatsApp
       </a>
       <a href="mailto:picnadlan@gmail.com" class="btn-outline">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
         Envoyer un email
       </a>
     </div>
@@ -1042,10 +1287,22 @@
         </div>
       </div>
       <div class="about-visual fade-up">
-        <span class="about-visual-icon">🏙️</span>
+        <img src="property.webp" width="1000" height="667" loading="lazy" decoding="async" alt="Salon lumineux d'un appartement avec vue sur Jérusalem">
+        <div class="about-visual-body">
         <p class="about-visual-text">« Votre bien géré comme s'il était le nôtre — avec soin, professionnalisme et engagement total. »</p>
         <p class="about-visual-sig">— Yaakov Picard</p>
+        <p class="photo-note">Images d'illustration</p>
+        </div>
       </div>
+    </div>
+  </section>
+
+  <!-- VIDEO: hidden until an ID is set in VIDEOS (script below) -->
+  <section class="video-section" data-video="fr" hidden>
+    <div class="max-container">
+      <span class="section-tag">Vidéo</span>
+      <h2 class="section-title">Découvrez Picard Gestion Immobilière</h2>
+      <div class="video-box"></div>
     </div>
   </section>
 
@@ -1055,36 +1312,63 @@
       <h2 class="section-title fade-up">Ce Que Nous Proposons</h2>
       <div class="services-grid">
         <div class="service-card fade-up">
-          <div class="service-icon">🔍</div>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10" cy="8" r="4"/><path d="M3 20c0-4 3-6 7-6M17 14a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM19.2 19.2 21.5 21.5"/></svg></div>
           <h3 class="service-title">Sélection des locataires</h3>
           <p class="service-desc">Recherche de locataires à profil stable et capacité financière prouvée — vérification approfondie avant chaque bail.</p>
         </div>
         <div class="service-card fade-up">
-          <div class="service-icon">📞</div>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></div>
           <h3 class="service-title">Disponibilité & Support</h3>
           <p class="service-desc">Disponibilité totale pour vous et vos locataires pour traiter tous les besoins, questions et problèmes liés au bien.</p>
         </div>
         <div class="service-card fade-up">
-          <div class="service-icon">🔧</div>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 1 5.3-3L17 6.3l.7 2 2 .7 2.8-2.8a4 4 0 0 1-5.4 5.2L8 20.5a2.1 2.1 0 0 1-3-3l9.200-9.100a4 4 0 0 1 .3-1.900z"/></svg></div>
           <h3 class="service-title">Réparations & Rénovations</h3>
           <p class="service-desc">Gestion et supervision professionnelle des travaux de réparation et de rénovation — dans les délais et le budget prévu.</p>
         </div>
         <div class="service-card fade-up">
-          <div class="service-icon">💳</div>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.500" y="5" width="19" height="14" rx="2"/><path d="M2.500 10h19M6 15h4"/></svg></div>
           <h3 class="service-title">Suivi des loyers</h3>
           <p class="service-desc">Suivi régulier des charges et des paiements de loyer, avec des rapports transparents et organisés au propriétaire.</p>
         </div>
         <div class="service-card fade-up">
-          <div class="service-icon">📋</div>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.500h6V4M8.500 10h7M8.500 14h7M8.500 17.500h4"/></svg></div>
           <h3 class="service-title">Mises à jour régulières</h3>
           <p class="service-desc">Des comptes rendus périodiques et organisés sur l'état de votre bien — pour que vous soyez toujours informé et serein.</p>
         </div>
         <div class="service-card fade-up">
-          <div class="service-icon">🤝</div>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21c0-4.500 3.500-7 8-7s8 2.500 8 7M9.500 18l2 2 3.500-3.500"/></svg></div>
           <h3 class="service-title">Accompagnement personnel</h3>
           <p class="service-desc">Service personnel et professionnel tout au long — pas un centre d'appel, pas des départements, une seule personne responsable.</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="digital">
+    <div class="digital-grid">
+      <div>
+        <span class="section-tag">Gestion numérique</span>
+        <h2 class="section-title fade-up">Tout est documenté, tout est clair</h2>
+        <div class="gold-line"></div>
+        <p class="section-lead fade-up">En plus du service personnalisé, nous avons créé nos propres outils numériques. Ce qui est fait dans votre bien est consigné au même endroit, sans se perdre entre les messages.</p>
+        <ul class="digital-list">
+          <li><strong>Suivi complet</strong>Visites, pannes, paiements et documents, avec photos et vidéos prises sur place.</li>
+          <li><strong>Suivi des pannes</strong>Chaque panne a un statut clair, du signalement à la résolution.</li>
+          <li><strong>Rapport au propriétaire</strong>Je vous envoie un lien vers le rapport de votre appartement, avec photos et détails. Il s'ouvre sur votre téléphone, sans mot de passe ni application.</li>
+          <li><strong>Signature des contrats à distance</strong>Bailleur, locataire et garants signent depuis leur téléphone, même de l'étranger.</li>
+        </ul>
+      </div>
+      <figure class="demo fade-up">
+        <div class="phone" aria-hidden="true">
+          <div class="phone-title">Rapport du bien</div>
+          <div class="phone-sub">Appartement exemple, Jérusalem</div>
+          <div class="phone-row"><b>Visite du bien<i>Consignée</i></b>Eau, électricité et climatisation vérifiées</div>
+          <div class="phone-row"><b>Fuite dans la cuisine<i>Résolue</i></b>Robinet remplacé, photos jointes</div>
+          <div class="phone-row"><b>Contrat de location<i>Signé</i></b><svg class="phone-sign" viewBox="0 0 130 34"><path d="M6 24c10-22 16-22 14-6s8 6 13-4 8-6 7 4 9 4 14-4 8 0 9 4 10 2 18-6 22-6 40-2"/></svg></div>
+        </div>
+        <figcaption>Illustration avec données d'exemple</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -1094,22 +1378,22 @@
       <h2 class="section-title fade-up">Simplement le bon choix pour votre bien</h2>
       <div class="why-grid">
         <div class="why-item fade-up">
-          <div class="why-num">01</div>
-          <h3 class="why-title">Expertise sur 3 villes</h3>
+          <div class="why-num" aria-hidden="true">01</div>
+          <h3 class="why-title">Expertise sur 2 villes</h3>
           <p class="why-desc">Connaissance approfondie des marchés locatifs de Jérusalem et Modi'in</p>
         </div>
         <div class="why-item fade-up">
-          <div class="why-num">02</div>
+          <div class="why-num" aria-hidden="true">02</div>
           <h3 class="why-title">Économie de temps & argent</h3>
           <p class="why-desc">Une gestion professionnelle qui prévient les problèmes et réduit les coûts à long terme</p>
         </div>
         <div class="why-item fade-up">
-          <div class="why-num">03</div>
+          <div class="why-num" aria-hidden="true">03</div>
           <h3 class="why-title">Transparence totale</h3>
           <p class="why-desc">Rapports réguliers, transparents et précis — vous savez toujours ce qui se passe</p>
         </div>
         <div class="why-item fade-up">
-          <div class="why-num">04</div>
+          <div class="why-num" aria-hidden="true">04</div>
           <h3 class="why-title">Clients satisfaits</h3>
           <p class="why-desc">Des années d'expérience et une réputation prouvée de service fiable et de qualité</p>
         </div>
@@ -1124,15 +1408,15 @@
         <h2 class="section-title fade-up">Nous Sommes à Votre Écoute</h2>
         <div class="gold-line"></div>
         <div class="contact-item fade-up">
-          <div class="contact-icon-wrap">📱</div>
+          <div class="contact-icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.500"/><path d="M11 18.500h2"/></svg></div>
           <div>
             <p class="contact-label">Téléphone & WhatsApp</p>
-            <a href="https://wa.me/972544634234" class="contact-value">+972 54-463-4234</a>
+            <a href="tel:+972544634234" class="contact-value" dir="ltr">+972 54-463-4234</a>
             <p class="contact-note">Disponible sur WhatsApp</p>
           </div>
         </div>
         <div class="contact-item fade-up">
-          <div class="contact-icon-wrap">✉️</div>
+          <div class="contact-icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg></div>
           <div>
             <p class="contact-label">Email</p>
             <a href="mailto:picnadlan@gmail.com" class="contact-value">picnadlan@gmail.com</a>
@@ -1140,7 +1424,7 @@
           </div>
         </div>
         <div class="contact-item fade-up">
-          <div class="contact-icon-wrap">📍</div>
+          <div class="contact-icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s7-7 7-12.500A7 7 0 0 0 5 9.500C5 15 12 22 12 22z"/><circle cx="12" cy="9.500" r="2.500"/></svg></div>
           <div>
             <p class="contact-label">Zone d'activité</p>
             <p class="contact-value" style="cursor:default">Jérusalem · Modi'in</p>
@@ -1152,7 +1436,7 @@
         <p>Contactez-nous maintenant et construisons ensemble la solution adaptée à votre bien. Première consultation — sans frais ni engagement.</p>
         <div class="cta-col">
           <a href="https://wa.me/972544634234" class="btn-primary" style="justify-content:center;">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.535 5.865L.057 23.854a.5.5 0 0 0 .608.608l6.059-1.463A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.68-.497-5.22-1.368l-.373-.214-3.869.934.977-3.788-.234-.392A9.953 9.953 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.535 5.865L.057 23.854a.5.5 0 0 0 .608.608l6.059-1.463A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.68-.497-5.22-1.368l-.373-.214-3.869.934.977-3.788-.234-.392A9.953 9.953 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
             Nous contacter sur WhatsApp
           </a>
           <a href="mailto:picnadlan@gmail.com" class="btn-outline" style="justify-content:center;color:var(--gold-light);border-color:rgba(200,169,110,0.4);">
@@ -1171,7 +1455,7 @@
         <div class="testimonial-card fade-up">
           <p class="testimonial-text">Je recommande Yaakov qui gère notre appartement à Modi'in. Au fil des années, il a résolu chaque problème et géré des situations complexes avec les locataires, le syndic et les résidents de l'immeuble, et a dirigé des travaux de réparation. Il va au-delà de ce qui est demandé, avec bonne humeur, tout en protégeant nos droits et en réduisant les dépenses.</p>
           <div class="testimonial-author">
-            <div class="testimonial-avatar">Y</div>
+            <div class="testimonial-avatar" aria-hidden="true">Y</div>
             <div>
               <p class="testimonial-name">Yoel & Sarah</p>
               <p class="testimonial-location">Mevo Modi'in</p>
@@ -1181,7 +1465,7 @@
         <div class="testimonial-card fade-up">
           <p class="testimonial-text">Nous sommes heureux de recommander Yaakov Picard qui gère notre appartement dans le quartier Givat Shaul. Yaakov fournit un service fiable et très efficace, répondant à chaque demande des locataires et à chaque besoin d'entretien — toujours avec une attitude positive et une réponse rapide. Nous le recommandons chaleureusement.</p>
           <div class="testimonial-author">
-            <div class="testimonial-avatar">M</div>
+            <div class="testimonial-avatar" aria-hidden="true">M</div>
             <div>
               <p class="testimonial-name">Michael & Ruth</p>
               <p class="testimonial-location">Gush Etzion</p>
@@ -1189,9 +1473,9 @@
           </div>
         </div>
         <div class="testimonial-card fade-up">
-          <p class="testimonial-text">Yaakov Picard gère mon appartement dans le quartier Katamon à Jérusalem. Au-delà des mises à jour régulières, j'ai la tranquillité d'esprit et la certitude que tout est géré de la meilleure façon possible.</p>
+          <p class="testimonial-text">Yaakov Picard gère mon appartement dans le quartier Katamonim à Jérusalem. Au-delà des mises à jour régulières, j'ai la tranquillité d'esprit et la certitude que tout est géré de la meilleure façon possible.</p>
           <div class="testimonial-author">
-            <div class="testimonial-avatar">N</div>
+            <div class="testimonial-avatar" aria-hidden="true">N</div>
             <div>
               <p class="testimonial-name">Nachum</p>
               <p class="testimonial-location">Jérusalem</p>
@@ -1201,7 +1485,7 @@
         <div class="testimonial-card fade-up">
           <p class="testimonial-text">Depuis plusieurs années, Yaakov gère notre bien dans le quartier Katamon. Il est toujours disponible et répond rapidement à nos besoins en tant que propriétaires et aux locataires pour tout ce qui concerne l'appartement. Nous le recommandons chaleureusement.</p>
           <div class="testimonial-author">
-            <div class="testimonial-avatar">M</div>
+            <div class="testimonial-avatar" aria-hidden="true">M</div>
             <div>
               <p class="testimonial-name">Meir H.</p>
               <p class="testimonial-location">Jérusalem</p>
@@ -1212,36 +1496,166 @@
     </div>
   </section>
 
+  </main>
+
   <footer>
-    <p>© 2025 Picard Gestion Immobilière — <span>Jérusalem · Modi'in</span> | +972 54-463-4234 | picnadlan@gmail.com</p>
+    <p>© 2026 Picard Gestion Immobilière | Yaakov Picard, exonéré de TVA (Osek Patur) | <span>Jérusalem · Modi'in</span></p>
+    <p><a href="tel:+972544634234" dir="ltr">+972 54-463-4234</a> | <a href="mailto:picnadlan@gmail.com">picnadlan@gmail.com</a></p>
+    <ul>
+      <li><a href="accessibility.html?lang=fr">Déclaration d'accessibilité</a></li>
+      <li><a href="privacy.html?lang=fr">Politique de confidentialité</a></li>
+      <li><a href="terms.html?lang=fr">Conditions d'utilisation</a></li>
+      <li><button type="button" class="cookie-settings">Paramètres des cookies</button></li>
+    </ul>
   </footer>
 </div>
 
+<a class="wa-float" href="https://wa.me/972544634234" aria-label="שליחת הודעת וואטסאפ" data-label="wa"><svg width="32" height="32" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.535 5.865L.057 23.854a.5.5 0 0 0 .608.608l6.059-1.463A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.68-.497-5.22-1.368l-.373-.214-3.869.934.977-3.788-.234-.392A9.953 9.953 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg></a>
+
+<!-- COOKIE CONSENT -->
+<div class="cookie-banner" role="region" aria-label="הסכמה לעוגיות" data-label="ck" tabindex="-1" hidden>
+  <div class="cookie-inner">
+    <p><span data-t="ckText"></span> <a href="privacy.html" data-href="privacy.html" data-t="more">מדיניות פרטיות</a></p>
+    <div class="cookie-actions"><button type="button" id="ck-no" data-t="no">לא מאשר/ת</button><button type="button" id="ck-yes" data-t="yes">מאשר/ת</button></div>
+  </div>
+</div>
+
 <script>
-function setLang(lang) {
-  document.querySelectorAll('.lang-section').forEach(el => el.classList.remove('active'));
-  document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
-  document.getElementById('lang-' + lang).classList.add('active');
-  event.target.classList.add('active');
-  document.documentElement.dir = lang === 'he' ? 'rtl' : 'ltr';
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-  observeFades();
-}
+var META={"he": ["פיקרד ניהול נכסים | ניהול דירות בירושלים ובמודיעין", "ניהול נכסים אישי ומקצועי בירושלים ובמודיעין: איתור שוכרים, מעקב תשלומים, תיקונים ועדכונים שוטפים לבעלי דירות. יותר מ-15 שנות ניסיון."], "en": ["Picard Property Management | Jerusalem & Modi'in", "Personal, professional property management in Jerusalem and Modi'in: tenant screening, rent tracking, repairs and regular updates for owners. Over 15 years of experience."], "fr": ["Picard Gestion Immobilière | Jérusalem et Modi'in", "Gestion immobilière personnalisée à Jérusalem et Modi'in : sélection des locataires, suivi des loyers, réparations et comptes rendus. Plus de 15 ans d'expérience."]};
+(function(){
+  'use strict';
+  var GA_ID='G-2V5471Q38C';
+  // להוספת סרטון: מזהה YouTube לכל שפה (החלק שאחרי v=). ריק = האזור מוסתר.
+  var VIDEOS={he:'',en:'',fr:''};
+  var T={
+    he:{skip:'דלג לתוכן',nav:'בחירת שפה',a11y:'תפריט נגישות',size:'גודל טקסט',bigger:'הגדלת טקסט',smaller:'הקטנת טקסט',hc:'ניגודיות גבוהה',reset:'איפוס',stmt:'הצהרת נגישות',
+      wa:'שליחת הודעת וואטסאפ',waText:'שלום יעקב, הגעתי דרך האתר ואשמח לקבל פרטים על ניהול נכסים.',
+      ck:'הסכמה לעוגיות',ckText:'נשמח להשתמש ב-Google Analytics כדי להבין איך משתמשים באתר. הוא יופעל רק אם תאשרו, ואפשר לשנות את הבחירה בכל עת בתחתית העמוד.',more:'מדיניות פרטיות',yes:'מאשר/ת',no:'לא מאשר/ת',play:'הפעלת הסרטון'},
+    en:{skip:'Skip to content',nav:'Choose language',a11y:'Accessibility menu',size:'Text size',bigger:'Increase text size',smaller:'Decrease text size',hc:'High contrast',reset:'Reset',stmt:'Accessibility statement',
+      wa:'Send a WhatsApp message',waText:'Hello Yaakov, I found you through the website and would like details about property management.',
+      ck:'Cookie consent',ckText:'We would like to use Google Analytics to understand how the site is used. It runs only if you accept, and you can change your choice at any time at the bottom of the page.',more:'Privacy policy',yes:'Accept',no:'Decline',play:'Play the video'},
+    fr:{skip:'Aller au contenu',nav:'Choisir la langue',a11y:"Menu d'accessibilité",size:'Taille du texte',bigger:'Agrandir le texte',smaller:'Réduire le texte',hc:'Contraste élevé',reset:'Réinitialiser',stmt:"Déclaration d'accessibilité",
+      wa:'Envoyer un message WhatsApp',waText:"Bonjour Yaakov, j'ai trouvé votre site et je souhaite des informations sur la gestion immobilière.",
+      ck:'Consentement aux cookies',ckText:"Nous souhaitons utiliser Google Analytics pour comprendre l'utilisation du site. Il ne s'active qu'avec votre accord, modifiable à tout moment en bas de page.",more:'Politique de confidentialité',yes:'Accepter',no:'Refuser',play:'Lire la vidéo'}
+  };
+  var root=document.documentElement,cur='he';
+  function $(s){return document.querySelector(s)}
+  function all(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+  function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+  function set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 
-function observeFades() {
-  const fades = document.querySelectorAll('.fade-up:not(.visible)');
-  const obs = new IntersectionObserver((entries) => {
-    entries.forEach((entry, i) => {
-      if (entry.isIntersecting) {
-        setTimeout(() => entry.target.classList.add('visible'), i * 80);
-        obs.unobserve(entry.target);
-      }
+  /* שפה */
+  function setLang(lang,user){
+    if(!T[lang])lang='he';
+    cur=lang;var t=T[lang];
+    all('.lang-section').forEach(function(el){var on=el.id==='lang-'+lang;el.classList.toggle('active',on);el.hidden=!on});
+    all('.lang-btn').forEach(function(b){var on=b.dataset.lang===lang;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on)});
+    root.lang=lang;root.dir=lang==='he'?'rtl':'ltr';
+    document.title=META[lang][0];
+    $('meta[name="description"]').content=META[lang][1];
+    all('[data-t]').forEach(function(el){el.textContent=t[el.dataset.t]});
+    all('[data-label]').forEach(function(el){el.setAttribute('aria-label',t[el.dataset.label])});
+    all('[data-href]').forEach(function(el){el.href=el.dataset.href+'?lang='+lang});
+    $('.skip-link').href='#main-'+lang;
+    $('.wa-float').href='https://wa.me/972544634234?text='+encodeURIComponent(t.waText);
+    if(user){
+      set('picard_lang',lang);
+      try{history.replaceState(null,'','?lang='+lang)}catch(e){}
+      window.scrollTo(0,0);
+    }
+    renderVideo();observeFades();
+  }
+
+  /* סרטון: נטען מ-YouTube רק אחרי לחיצה */
+  function renderVideo(){
+    all('.video-section').forEach(function(s){
+      var id=VIDEOS[s.dataset.video],box=s.querySelector('.video-box');
+      box.textContent='';s.hidden=!id;
+      if(!id||s.dataset.video!==cur)return;
+      var b=document.createElement('button');b.type='button';b.className='video-play';
+      b.innerHTML='<span aria-hidden="true">▶</span>';b.appendChild(document.createTextNode(T[cur].play));
+      b.onclick=function(){
+        var f=document.createElement('iframe');
+        f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&cc_load_policy=1&hl='+cur;
+        f.title=s.querySelector('h2').textContent;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+        f.referrerPolicy='strict-origin-when-cross-origin';f.allowFullscreen=true;
+        box.textContent='';box.appendChild(f);f.focus();
+      };
+      box.appendChild(b);
     });
-  }, { threshold: 0.1 });
-  fades.forEach(el => obs.observe(el));
-}
+  }
 
-document.addEventListener('DOMContentLoaded', observeFades);
+  /* אנימציית גלילה */
+  function observeFades(){
+    var f=all('.lang-section.active .fade-up:not(.visible)');
+    if(!('IntersectionObserver' in window)){f.forEach(function(el){el.classList.add('visible')});return}
+    var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');o.unobserve(e.target)}})},{threshold:0.1});
+    f.forEach(function(el){o.observe(el)});
+  }
+
+  /* תפריט נגישות */
+  var size=0,hc=false;
+  function applyA11y(save){
+    root.style.fontSize=size?(100+size*15)+'%':'';
+    root.classList.toggle('hc',hc);
+    $('#a11y-hc').setAttribute('aria-pressed',hc);
+    $('#a11y-size').textContent=(100+size*15)+'%';
+    if(save)set('picard_a11y',size+','+(hc?1:0));
+  }
+  function panel(open){$('#a11y-panel').hidden=!open;$('.a11y-btn').setAttribute('aria-expanded',open)}
+
+  /* הסכמה ו-Google Analytics: שום דבר לא נטען מ-Google Analytics לפני אישור */
+  var banner=$('.cookie-banner');
+  function loadGA(){
+    if(window.gtag)return;
+    window.dataLayer=window.dataLayer||[];
+    window.gtag=function(){dataLayer.push(arguments)};
+    gtag('js',new Date());gtag('config',GA_ID);
+    var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;
+    document.head.appendChild(s);
+  }
+  function clearGA(){
+    window['ga-disable-'+GA_ID]=true;
+    var h=location.hostname;
+    document.cookie.split(';').forEach(function(c){
+      var n=c.split('=')[0].trim();
+      if(/^_ga/.test(n))['',';domain='+h,';domain=.'+h].forEach(function(d){document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/'+d});
+    });
+  }
+  function showBanner(open,focus){
+    banner.hidden=!open;document.body.classList.toggle('banner-open',open);
+    if(focus)banner.focus();
+  }
+  function choose(v){
+    var had=!!window.gtag;
+    set('picard_consent',v);showBanner(false);
+    if(v==='yes'){window['ga-disable-'+GA_ID]=false;loadGA()}
+    else{clearGA();if(had){history.replaceState(null,'',location.pathname+location.search);location.reload();return}}
+    $('.lang-section.active main').focus({preventScroll:true});
+  }
+
+  all('.lang-btn').forEach(function(b){b.onclick=function(){setLang(b.dataset.lang,true)}});
+  $('.a11y-btn').onclick=function(){panel($('#a11y-panel').hidden)};
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!$('#a11y-panel').hidden){panel(false);$('.a11y-btn').focus()}});
+  $('#a11y-plus').onclick=function(){size=Math.min(4,size+1);applyA11y(true)};
+  $('#a11y-minus').onclick=function(){size=Math.max(0,size-1);applyA11y(true)};
+  $('#a11y-hc').onclick=function(){hc=!hc;applyA11y(true)};
+  $('#a11y-reset').onclick=function(){size=0;hc=false;applyA11y(true)};
+
+  var a=(get('picard_a11y')||'0,0').split(',');size=Math.min(4,Math.max(0,parseInt(a[0],10)||0));hc=a[1]==='1';applyA11y();
+  var q=(location.search.match(/[?&]lang=(he|en|fr)\b/)||[])[1];
+  setLang(q||get('picard_lang')||'he');
+  if(q)set('picard_lang',q);
+
+  if(banner){
+    $('#ck-yes').onclick=function(){choose('yes')};
+    $('#ck-no').onclick=function(){choose('no')};
+    all('.cookie-settings').forEach(function(b){b.onclick=function(){showBanner(true,true)}});
+    var c=get('picard_consent');
+    if(c==='yes')loadGA();
+    if(!c||location.hash==='#cookies')showBanner(true,location.hash==='#cookies');
+  }
+})();
 </script>
 </body>
 </html>
